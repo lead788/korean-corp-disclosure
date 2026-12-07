@@ -1,0 +1,53 @@
+{
+  "name": "korean-corp-disclosure",
+  "version": "1.0.0",
+  "description": "상장·외감 기업의 기업 스냅샷, 공시 이벤트, 재무 건전성을 분석하는 Node.js 라이브러리 | Corporate snapshot, disclosure events and financial health analysis for Korean companies.",
+  "keywords": [
+    "korean",
+    "korea",
+    "corporate-disclosure",
+    "financial-statements",
+    "company-analysis",
+    "기업공시",
+    "재무제표",
+    "재무건전성",
+    "기업분석",
+    "공시분석",
+    "상장사조회",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/dart_company?utm_source=npm&utm_medium=lib&utm_campaign=korean-corp-disclosure",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-corp-disclosure.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-corp-disclosure/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
