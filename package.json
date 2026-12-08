@@ -1,6 +1,6 @@
 {
   "name": "korean-corp-disclosure",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "상장·외감 기업의 기업 스냅샷, 공시 이벤트, 재무 건전성을 분석하는 Node.js 라이브러리 | Corporate snapshot, disclosure events and financial health analysis for Korean companies.",
   "keywords": [
     "korean",
